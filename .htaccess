@@ -1,0 +1,4 @@
+# Arahkan semua request ke folder public/ (Laragon: http://localhost/koperasi_syariah_attanwir/)
+RewriteEngine On
+RewriteRule ^$ public/ [L]
+RewriteRule ^((?!public/).*)$ public/$1 [L]
