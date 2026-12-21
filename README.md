@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kopsyah Talun Institut Attanwir
 Aplikasi Manajemen Simpanan dan Pembiayaan Koperasi Syariah Berbasis Web (PHP 8 OOP + MVC, tanpa framework).
 
@@ -37,3 +38,6 @@ Pulihkan dengan Load SQL file di HeidiSQL. Simpan salinan backup di tempat yang 
 - Akad, margin/ujrah, dan kebijakan lain (`config/config.php`) harus dikonfirmasi ke pihak koperasi.
 - Ganti password akun demo (`admin`, `petugas`) sebelum dipakai.
 - Set `debug` menjadi `false` di `config/config.php` saat produksi.
+=======
+# uas-pbo
+>>>>>>> 3e18c9df38ad446c7ec2be966404c516c97bfc56
